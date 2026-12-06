@@ -1,0 +1,8 @@
+# backups e planilhas gerados pelo sistema podem conter dados pessoais: nunca vão para o repositório
+*-backup-*.json
+patrim-backup-*.json
+*.csv
+*.pdf
+.DS_Store
+__pycache__/
+*.log
